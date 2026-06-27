@@ -18,3 +18,4 @@ Sistema de trabajo para analizar requerimientos de clientes y convertirlos en pl
 ## Principio rector
 
 La tecnología se selecciona según el requerimiento del cliente, no por moda tecnológica.# agentic-app-delivery-factory
+# agentic-app-delivery-factory
